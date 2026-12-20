@@ -1,0 +1,19 @@
+{
+  "name": "@liuhange/dsh-markdown-preview",
+  "displayName": { "en": "Markdown Preview", "zh": "Markdown 实时预览" },
+  "tagline": {
+    "en": "Markdown → HTML preview, outline and lint right in the chat.",
+    "zh": "对话内 Markdown 实时预览、大纲提取与格式检查"
+  },
+  "description": {
+    "en": "Markdown preview and lint inside the chat: renders headings (with anchor ids), bold/italic/strikethrough, inline code and fenced code blocks, tables, ordered/unordered lists, blockquotes, links/images and horizontal rules to HTML; can emit a full standalone HTML document with styles; extracts the heading outline with matching anchor ids; lints unclosed fences, table column mismatches, empty links, unsafe link schemes and overlong lines. Pure functions, zero dependencies. No config, no API key.",
+    "zh": "对话内 Markdown 预览与检查：把标题（带锚点 id）、粗体/斜体/删除线、行内代码与围栏代码块、表格、有序/无序列表、引用、链接/图片、分隔线渲染为 HTML；可输出带样式的完整独立 HTML 文档；提取标题大纲（锚点与渲染结果一致）；检查未闭合代码块、表格列数不齐、空链接、不安全链接协议、过长行。纯函数、零依赖。零配置、零密钥。"
+  },
+  "tags": ["dsh", "markdown", "preview", "html", "outline", "lint"],
+  "tools": ["md_preview_render", "md_preview_outline", "md_preview_lint"],
+  "commands": ["preview"],
+  "install": "dsh plugin --profile web add @liuhange/dsh-markdown-preview",
+  "compat": { "dsh": ">=0.2.2-rc.5 <0.3.0", "node": ">=20", "l5": true },
+  "license": "MIT",
+  "price": 0
+}

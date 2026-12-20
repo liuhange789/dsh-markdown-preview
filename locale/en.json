@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Markdown Preview",
+    "description": "Markdown preview and lint inside the chat: render to HTML (headings, tables, code, lists, quotes, links), extract the outline, flag unclosed fences and broken tables."
+  }
+}
