@@ -1,15 +1,27 @@
 {
   "name": "@liuhange/dsh-markdown-preview",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Markdown preview and lint inside the chat: renders headings, tables, code blocks, lists, quotes and links to HTML, extracts the outline and flags broken fences/tables. No config, no API key.",
-  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "markdown", "preview", "html", "render", "outline", "lint", "markdown预览"],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "markdown",
+    "preview",
+    "html",
+    "render",
+    "outline",
+    "lint",
+    "markdown预览"
+  ],
   "author": "liuhange",
   "license": "MIT",
   "type": "module",
   "main": "./lib/index.js",
   "exports": {
     ".": "./lib/index.js",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./client": "./lib/client.js"
   },
   "files": [
     "lib",
@@ -23,6 +35,12 @@
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "slots"
+      ]
     }
   },
   "scripts": {
@@ -45,6 +63,6 @@
   },
   "publishConfig": {
     "access": "public",
-    "provenance": true
+    "provenance": false
   }
 }
